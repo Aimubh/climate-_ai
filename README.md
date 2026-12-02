@@ -54,13 +54,13 @@ Open `http://127.0.0.1:8090/`. Double-clicking `site/index.html` also works.
 ## What the model is
 
 - **Data:** Open-Meteo's archive, daily values for New Delhi, Jaipur, Lucknow, Ahmedabad, Bhopal, Kolkata,
-  Nagpur, Mumbai, Pune, Hyderabad, Chennai and Bengaluru, from 2015-01-01 to yesterday. About 51,000 city-days.
+  Nagpur, Mumbai, Pune, Hyderabad, Chennai and Bengaluru, from 2015-01-01 to yesterday. About 52,000 city-days.
 - **Target:** the next day's maximum temperature.
 - **Features (19):** the day's max, min and mean temperature, humidity, rain, wind speed and direction, pressure,
   three days of temperature lags, the day-on-day temperature and pressure change, day of year, latitude and longitude.
 - **Model:** `HistGradientBoostingRegressor` from scikit-learn. About 1 MB on disk.
 - **Split:** time-ordered. The last 365 days are never seen in training.
-- **Result** on the held-out year: mean absolute error **0.92 °C**, against **1.02 °C** for simply carrying today's
+- **Result** on the held-out year: mean absolute error **0.93 °C**, against **1.00 °C** for simply carrying today's
   high forward. The site prints both numbers under every forecast.
 
 Today's row for live scoring comes from the forecast feed, so the last hours of "today" are the feed's

@@ -1,127 +1,113 @@
 {
- "headline": "Heat persists in Ahmedabad and Mumbai, while monsoon withdrawal affects northern cities",
- "dateline": "26 October 2026, 16:45 IST",
- "on_air": "Good evening, viewers. Today, we see a mix of clear skies and overcast conditions across India. The heat is particularly intense in Ahmedabad and Mumbai, with temperatures expected to remain high tomorrow. In Ahmedabad, the temperature will peak at 35.8°C, while in Mumbai, it will hit 36.6°C. Monsoon withdrawal is affecting northern cities like Lucknow and Jaipur, leading to cooler temperatures. Lucknow will see a maximum of 31.2°C, down from 31.6°C today. In Jaipur, the temperature will drop to 31.3°C from 32.2°C. The air over Ahmedabad is heading towards Mumbai, with the system expected to reach Pune in 24 hours, with high confidence. The winds are steady and strong, at 8.4 km/h. In the south, Chennai and Bengaluru will remain overcast, with temperatures cooling slightly. Tomorrow, we'll see a mix of clear and overcast skies, with the monsoon's influence gradually waning. Stay tuned for updates. Back to you.",
+ "headline": "Bengaluru swings 2.1 C; Chennai wettest at 1.9 mm",
+ "dateline": "2026-12-02 16:45 IST",
+ "on_air": "New Delhi: 20.3 C, overcast, wind 2.4 km/h from the north-east, 0.0 mm of rain today. Jaipur: 22.2 C, partly cloudy, wind 6.3 km/h from the east, 0.0 mm of rain today. Lucknow: 21.8 C, overcast, wind 3.7 km/h from the north-west, 0.0 mm of rain today. Ahmedabad: 29.9 C, clear sky, wind 5.1 km/h from the east, 0.0 mm of rain today. Bhopal: 24.3 C, clear sky, wind 6.1 km/h from the east, 0.0 mm of rain today. Kolkata: 24.3 C, clear sky, wind 5.0 km/h from the north, 0.0 mm of rain today. Nagpur: 26.6 C, clear sky, wind 8.6 km/h from the east, 0.0 mm of rain today. Mumbai: 30.4 C, clear sky, wind 8.7 km/h from the west, 0.0 mm of rain today. Pune: 28.2 C, clear sky, wind 10.4 km/h from the east, 0.0 mm of rain today. Hyderabad: 26.8 C, mainly clear, wind 6.8 km/h from the east, 0.0 mm of rain today. Chennai: 28.2 C, overcast, wind 16.5 km/h from the north-east, 1.9 mm of rain today. Bengaluru: 26.3 C, drizzle, wind 14.6 km/h from the east, 1.1 mm of rain today.",
  "changes": [
   {
-   "city": "Lucknow",
-   "what_changed": "Temperature dropped by 1.1°C, and cloud cover increased from 0% to 1%.",
-   "why": "Monsoon withdrawal is likely causing a drop in temperature and a slight increase in cloud cover."
-  },
-  {
-   "city": "Jaipur",
-   "what_changed": "Temperature dropped by 0.9°C, and cloud cover increased from 40% to 41%.",
-   "why": "Likely due to the same monsoon withdrawal affecting northern cities."
-  },
-  {
-   "city": "Ahmedabad",
-   "what_changed": "Temperature dropped by 0.6°C, and cloud cover increased from 0% to 95%.",
-   "why": "A thunderstorm outflow is likely causing the temperature drop and increased cloud cover."
-  },
-  {
-   "city": "Mumbai",
-   "what_changed": "Temperature increased by 0.6°C, and cloud cover increased from 4% to 46%.",
-   "why": "The system over Ahmedabad is likely moving towards Mumbai, bringing in moisture and clouds."
+   "city": "Bengaluru",
+   "what_changed": "daytime high up 2.1 C on yesterday",
+   "why": "Rules mode gives no cause. Run with a model for the why."
   }
  ],
  "next": {
-  "system": "the rain over Ahmedabad",
-  "from_city": "Ahmedabad",
-  "to_city": "Pune",
+  "system": "the rain over Chennai",
+  "from_city": "Chennai",
+  "to_city": "Bengaluru",
   "eta_hours": 24,
-  "confidence": "high",
-  "reason": "The wind is steady at 8.4 km/h, and the air over Ahmedabad is heading towards Pune."
+  "confidence": "low",
+  "reason": "Air over Chennai moves toward Bengaluru on the north-east wind, about 396 km in 24 hours. A straight-line estimate, nothing more."
  },
  "watch": [
-  "Keep an eye on the monsoon's withdrawal, as it continues to affect northern cities.",
-  "Stay hydrated and use cooling measures as temperatures remain high in southern cities."
+  "Chennai: drizzle, 0.3 mm expected tomorrow",
+  "New Delhi: overcast, 0.0 mm expected tomorrow",
+  "Jaipur: overcast, 0.0 mm expected tomorrow"
  ],
- "source": "local:qwen2.5:7b",
- "generated_at": "2026-10-26T16:49+05:30",
+ "source": "rules",
+ "generated_at": "2026-12-02T16:56+05:30",
  "cities": [
   {
    "city": "New Delhi",
-   "temp_c": 27.3,
-   "sky": "clear sky",
-   "wind_kmh": 6.8,
-   "wind_from": "north-west"
+   "temp_c": 20.3,
+   "sky": "overcast",
+   "wind_kmh": 2.4,
+   "wind_from": "north-east"
   },
   {
    "city": "Jaipur",
-   "temp_c": 30.7,
-   "sky": "mainly clear",
-   "wind_kmh": 12.9,
-   "wind_from": "north-east"
+   "temp_c": 22.2,
+   "sky": "partly cloudy",
+   "wind_kmh": 6.3,
+   "wind_from": "east"
   },
   {
    "city": "Lucknow",
-   "temp_c": 29.7,
-   "sky": "clear sky",
-   "wind_kmh": 8.1,
-   "wind_from": "west"
+   "temp_c": 21.8,
+   "sky": "overcast",
+   "wind_kmh": 3.7,
+   "wind_from": "north-west"
   },
   {
    "city": "Ahmedabad",
-   "temp_c": 35.7,
-   "sky": "overcast",
-   "wind_kmh": 8.4,
-   "wind_from": "south-east"
+   "temp_c": 29.9,
+   "sky": "clear sky",
+   "wind_kmh": 5.1,
+   "wind_from": "east"
   },
   {
    "city": "Bhopal",
-   "temp_c": 30.2,
-   "sky": "mainly clear",
-   "wind_kmh": 13.4,
-   "wind_from": "north-east"
+   "temp_c": 24.3,
+   "sky": "clear sky",
+   "wind_kmh": 6.1,
+   "wind_from": "east"
   },
   {
    "city": "Kolkata",
-   "temp_c": 30.9,
+   "temp_c": 24.3,
    "sky": "clear sky",
-   "wind_kmh": 6.4,
+   "wind_kmh": 5.0,
    "wind_from": "north"
   },
   {
    "city": "Nagpur",
-   "temp_c": 32.5,
+   "temp_c": 26.6,
    "sky": "clear sky",
-   "wind_kmh": 12.2,
-   "wind_from": "north-east"
+   "wind_kmh": 8.6,
+   "wind_from": "east"
   },
   {
    "city": "Mumbai",
-   "temp_c": 33.4,
+   "temp_c": 30.4,
    "sky": "clear sky",
-   "wind_kmh": 8.6,
-   "wind_from": "north-west"
+   "wind_kmh": 8.7,
+   "wind_from": "west"
   },
   {
    "city": "Pune",
-   "temp_c": 31.1,
+   "temp_c": 28.2,
    "sky": "clear sky",
-   "wind_kmh": 13.2,
-   "wind_from": "north-east"
+   "wind_kmh": 10.4,
+   "wind_from": "east"
   },
   {
    "city": "Hyderabad",
-   "temp_c": 29.5,
+   "temp_c": 26.8,
    "sky": "mainly clear",
+   "wind_kmh": 6.8,
+   "wind_from": "east"
+  },
+  {
+   "city": "Chennai",
+   "temp_c": 28.2,
+   "sky": "overcast",
    "wind_kmh": 16.5,
    "wind_from": "north-east"
   },
   {
-   "city": "Chennai",
-   "temp_c": 28.3,
-   "sky": "overcast",
-   "wind_kmh": 15.0,
-   "wind_from": "north"
-  },
-  {
    "city": "Bengaluru",
-   "temp_c": 25.8,
-   "sky": "overcast",
-   "wind_kmh": 10.6,
-   "wind_from": "north-east"
+   "temp_c": 26.3,
+   "sky": "drizzle",
+   "wind_kmh": 14.6,
+   "wind_from": "east"
   }
  ]
 }
